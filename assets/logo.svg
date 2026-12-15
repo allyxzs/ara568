@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="28" fill="#24352b"/>
+  <!-- carnê atrás -->
+  <rect x="118" y="34" width="92" height="172" rx="5" fill="#fffaf0" stroke="#c9b586" stroke-width="3"/>
+  <g fill="#3d5a46">
+    <circle cx="130" cy="52" r="4"/><circle cx="130" cy="80" r="4"/>
+    <circle cx="130" cy="108" r="4"/><circle cx="130" cy="136" r="4"/>
+    <circle cx="130" cy="164" r="4"/><circle cx="130" cy="192" r="4"/>
+  </g>
+  <g stroke="#c9b586" stroke-width="2" stroke-dasharray="5 4">
+    <line x1="142" y1="66" x2="202" y2="66"/><line x1="142" y1="94" x2="202" y2="94"/>
+    <line x1="142" y1="122" x2="202" y2="122"/><line x1="142" y1="150" x2="202" y2="150"/>
+    <line x1="142" y1="178" x2="202" y2="178"/>
+  </g>
+  <g font-family="Georgia,serif" font-size="13" fill="#24352b">
+    <text x="146" y="60">01/24</text><text x="146" y="88">02/24</text>
+    <text x="146" y="116">03/24</text><text x="146" y="144">04/24</text>
+    <text x="146" y="172">05/24</text>
+  </g>
+  <!-- calculadora de mesa na frente -->
+  <rect x="30" y="48" width="104" height="156" rx="14" fill="#31463a" stroke="#16241c" stroke-width="4"/>
+  <rect x="44" y="64" width="76" height="34" rx="5" fill="#cfe3b8" stroke="#8aa873" stroke-width="3"/>
+  <text x="114" y="89" text-anchor="end" font-family="monospace" font-size="17" font-weight="bold" fill="#24352b">1,49%</text>
+  <g>
+    <rect x="44" y="110" width="20" height="18" rx="4" fill="#e8dfc8"/>
+    <rect x="72" y="110" width="20" height="18" rx="4" fill="#e8dfc8"/>
+    <rect x="100" y="110" width="20" height="18" rx="4" fill="#b3402e"/>
+    <rect x="44" y="136" width="20" height="18" rx="4" fill="#e8dfc8"/>
+    <rect x="72" y="136" width="20" height="18" rx="4" fill="#e8dfc8"/>
+    <rect x="100" y="136" width="20" height="18" rx="4" fill="#1f6f54"/>
+    <rect x="44" y="162" width="48" height="22" rx="5" fill="#d98a2b"/>
+    <rect x="100" y="162" width="20" height="22" rx="4" fill="#e8dfc8"/>
+  </g>
+  <text x="68" y="179" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-weight="bold" fill="#fff7e8">=</text>
+  <text x="120" y="228" text-anchor="middle" font-family="Georgia,serif" font-size="15" letter-spacing="3" fill="#f7f0dc">ARA 568</text>
+</svg>
