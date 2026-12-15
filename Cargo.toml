@@ -1,0 +1,18 @@
+[package]
+name = "ara568"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 568 · Crédito & Empréstimos — simulações, taxas e saúde das dívidas (família ARA 5xx)"
+license = "MIT"
+
+[lib]
+name = "ara568"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara568"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
